@@ -1,7 +1,7 @@
 # Acceptance Protocol - Issue #1
 
 **Issue**: Composable PM body of knowledge and project profiles in spec-kit-pm
-**Branch**: feature/001-pm-body-of-knowledge (spec-kit-pm @ c473fa6, spec-kit-pm-dev @ e1434a2)
+**Branch**: feature/001-pm-body-of-knowledge (spec-kit-pm @ c473fa6 in round 1, @ 7f49950 in round 2; spec-kit-pm-dev @ e1434a2)
 **Tester**: Claude Code in the Tester role, session of Zdenek
 **Date**: 2026-12-17
 **Testing OS**: Linux, Ubuntu 26.04, amd64, physical host (`portunix system info`)
@@ -39,7 +39,7 @@ rows (a defect of the helper script, not of the kit). Fixed and run again: 66 / 
 ### Functional Tests
 
 - [x] Feature works as specified
-- [ ] Acceptance criteria met — criterion 5 is not met (B1, B2), see Findings
+- [x] Acceptance criteria met — criterion 5 only after the fixes of round 2, see [Round 2](#round-2)
 - [x] Edge cases handled (20 injected faults detected)
 
 Acceptance criteria of the issue:
@@ -49,9 +49,9 @@ Acceptance criteria of the issue:
 2. Profile `ai-innovation` composes modules by `id` without copying: met
 3. JSON Schemas in `contracts/` and tests that validate the manifests: met
 4. A test detects a profile with an unknown module: met (`test_profile_with_unknown_module_is_detected`, F01)
-5. No copied text; licensed modules name the source, the licence and how to obtain it: **not
-   met** — no copied text was found, but two licence statements are wrong (B1, B2) and the
-   licence rule contradicts the modules (B3)
+5. No copied text; licensed modules name the source, the licence and how to obtain it: not
+   met in round 1 — no copied text was found, but two licence statements were wrong (B1, B2) and
+   the licence rule contradicted the modules (B3); met in round 2
 6. `specpm init` installs `body-of-knowledge/`: met (`test_cli.py`, `001-wheel`)
 7. README, CLAUDE.md and README.cs.md describe the feature; markdownlint passes: met
 8. Open questions decided and written in the issue file: met (section *Decisions*)
@@ -69,6 +69,9 @@ nothing in the kit.
   Python tests without platform code
 
 ## Findings
+
+All findings B1–B3 and R1–R4 were fixed in spec-kit-pm commit 7f49950 and checked in
+[Round 2](#round-2). The text below is the record of round 1.
 
 ### Blocking — Defects of This Branch
 
@@ -128,14 +131,41 @@ merge. Each one is a new issue:
 - The agent could not put all gates into `gantt.md` because the trial Charter knows only one gate
   date; expected behaviour.
 
+## Round 2
+
+**Date**: 2026-12-17
+**Tested commit**: spec-kit-pm 7f49950 (`fix(001): correct licence data and align modules after
+acceptance review`), committed tree without local changes
+**Test runs**: 5 jobs in parallel (`001-r2-full`, `001-r2-main`, `001-r2-faults`, `001-r2-fixes`,
+`001-r2-lint`); logs in `.test-runs/20261217-2227*-001-r2-*.log`. The comparison with `main` ran
+from a separate git worktree.
+
+| Job | Result | What it checks |
+| --- | ------ | -------------- |
+| `001-r2-full` | 268 passed | Full suite on the branch (215 in round 1, plus 53 checks of `artifacts`) |
+| `001-r2-main` | 45 passed | Suite on `main` (601c631); all 45 tests also pass on the branch |
+| `001-r2-faults` | 21 / 21 detected | The 20 faults of round 1 and F21: `artifacts` differs from the *Outputs* of the instructions (R2) |
+| `001-r2-fixes` | 6 / 6 | B1 owner Stage-Gate Inc. everywhere and no old owner left; B2 ICB4 `paid` with both access routes; B3 rule with 5 points in English and Czech, documented paid modules name their source; R1 scope of the pre-mortem; R3 gate brief template and file name; R4 mapping of all steps of `ai-dominant` and the gates |
+| `001-r2-lint` | 0 issues | markdownlint of 24 files of spec-kit-pm and the issue and protocol files |
+
+The values of B1 and B2 were checked against the web sources found in round 1 (`001-sources`),
+not searched again. `001-r2-fixes` ran three times: the first two runs failed on defects of the
+check itself (a wrapped line of the instructions, then the counting of the rules after joining the
+lines). The kit was not changed between the runs.
+
+Per [ISSUE-DEVELOPMENT-METHODOLOGY.md](../contributing/ISSUE-DEVELOPMENT-METHODOLOGY.md), round 2
+added one new synthetic case (F21) and no further round: round 1 found no regression against
+`main`. The manual agent test was not repeated; the fixes do not change how a module is found.
+
 ## Final Decision
 
-STATUS: CONDITIONAL
+STATUS: PASS
 
-Approval for merge: NO
+Approval for merge: YES
 
-Conditions for approval: fix B1, B2, B3 and R1, R2, R3 on the branch; then a new round runs
-`001-full`, `001-faults`, `001-lint`, `001-sources` and the regression against `main`.
+Round 1 was CONDITIONAL; all conditions (B1, B2, B3, R1, R2, R3) are met in round 2, and the
+recommendation R4 is implemented. The open gaps outside this branch are issues #2–#6 and do not
+block the merge.
 
 **Date**: 2026-12-17
 **Tester signature**: Claude Code (Tester role), session of Zdenek

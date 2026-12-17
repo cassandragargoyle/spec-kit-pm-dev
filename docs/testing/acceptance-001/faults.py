@@ -55,6 +55,8 @@ FAULTS: dict[str, Callable[[Path], None]] = {
     "F18-kit-item-not-in-wheel": lambda r: replace(f(r, Path("pyproject.toml")), '"body-of-knowledge" = "specify_cli/core_pack/body-of-knowledge"\n', ""),
     "F19-duplicate-module-id": lambda r: shutil.copytree(f(r, BOK / "techniques/swot"), f(r, BOK / "approaches/swot")),
     "F20-profile-unknown-principle": lambda r: edit_json(f(r, PROF / "manifest.json"), lambda d: d["principles"].append("no-such-principle")),
+    # round 2: finding R2
+    "F21-artifacts-differ-from-outputs": lambda r: edit_json(f(r, BOK / "methodologies/crisp-dm/manifest.json"), lambda d: d["artifacts"].remove("decisions.md")),
 }
 
 
