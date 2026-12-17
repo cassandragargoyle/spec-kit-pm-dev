@@ -133,6 +133,33 @@ nemá položky; struktura s ní musí počítat.
    `techniques/pre-mortem`).
 3. Které soubory profilu (`lifecycle`, `gates`, `governance`, `roles`) patří do první verze.
 
+## Rozhodnutí
+
+Autor nechal otevřené otázky na implementaci (2026-12-17). Rozhodnuto takto:
+
+1. **Skládané profily jdou do nového adresáře nejvyšší úrovně `project-profiles/<id>/`.**
+   `profiles/` vznikl s prvním návrhem kitu (spec 003) jako profil **organizace**, která si kit
+   forkuje: `profiles/<org>/identity.yml`, principy organizace v `profiles/<org>/principles/`,
+   další otázky iniciace. `agents/pm.md` vybírá z `profiles/` nejvýš jeden profil podle organizace
+   a profily nikdy neslučuje. Skládaný profil projektu je jiná věc (volí se pro projekt a skládá
+   moduly), sdílený adresář by toto pravidlo porušil. `profiles/` zůstává organizacím a popisuje
+   se jako „profil organizace“; nový pojem je „profil projektu“.
+2. **Plochá cesta modulu `body-of-knowledge/<typ>/<id>/`** (např. `techniques/pre-mortem/`), kde
+   `<typ>` je množné číslo hodnoty `type` z manifestu. Skupina z podkladu (`risk-management`) je
+   pole `category` v manifestu, takže modul se najde jedním pravidlem a test ověří, že cesta
+   odpovídá `type` a `id`. Každé `id` je jedinečné v celém katalogu.
+3. **První verze profilu projektu: `manifest.json`, `README.md` a `lifecycle.json`.**
+   `lifecycle.json` obsahuje fáze profilu a rozhodovací brány mezi nimi (jeden kontrakt, protože
+   brána existuje jen mezi dvěma fázemi). `governance.json` a `roles.json` vynechány: role projektu
+   jmenuje Charter a jejich přiřazení je výstupem techniky RACI. Lze je přidat později s vlastním
+   kontraktem.
+4. **Další rozhodnutí implementace:**
+   - Pole manifestu `status` je `catalogued` (jen manifest) nebo `documented` (s
+     `instructions.md`); `instructions.md` je povinný jen u modulů `documented`.
+   - Položky jmenované jen v přehledu podle přístupu dostanou kategorii: Scrumban -> approach,
+     Crystal -> methodology. PMBOK Guide, zmíněný v poznámce ke standardům, je modul typu standard.
+   - Charter jmenuje profil ve volitelném poli front matter `project_profile`.
+
 ## Mimo rozsah
 
 - Implementace v `portunix specpm` (Go, repozitář Portunix). Kit je kanonický zdroj; na
