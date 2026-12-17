@@ -1,0 +1,19 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "cassandragargoyle",
+    "markdownlint",
+    "portunix",
+    "pyproject",
+    "venv"
+  ],
+  "ignorePaths": [
+    ".git",
+    ".venv",
+    ".translated",
+    "node_modules",
+    "dist",
+    "uv.lock"
+  ]
+}

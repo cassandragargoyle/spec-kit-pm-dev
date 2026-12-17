@@ -1,0 +1,58 @@
+#!/bin/sh
+# Generated from bootstrap-scripts template (scripts/git-hooks/commit-msg)
+#
+# A shell and Python file: the shell runs the lines up to the closing quotes and starts
+# Python, for which these lines are a string. Uses uv when it is on PATH, else python3 or
+# python: the git client of an IDE can have another PATH than the terminal
+''':'
+if command -v uv >/dev/null 2>&1; then exec uv run --script --quiet "$0" "$@"; fi
+if command -v python3 >/dev/null 2>&1; then exec python3 "$0" "$@"; fi
+exec python "$0" "$@"
+'''
+# /// script
+# requires-python = ">=3.9"
+# dependencies = []
+# ///
+"""Reject a commit message with an AI assistant attribution (Co-Authored-By: Claude).
+
+The project rules in AGENTS.md forbid this attribution. Git calls the hook with the
+path of the file that holds the commit message; a non-zero exit code stops the commit.
+Activate the hooks of the project with ``make setup`` (or ``uv run scripts/setup-env.py``).
+"""
+
+# No 'from __future__' import: the string of shell lines above comes first
+import re
+import sys
+from pathlib import Path
+from typing import List
+
+# Attribution trailer of an AI assistant, in any letter case
+_FORBIDDEN = re.compile(r"^\s*Co-Authored-By:.*(claude|anthropic).*$", re.IGNORECASE | re.MULTILINE)
+
+
+def forbidden_lines(message: str) -> List[str]:
+    """Return the forbidden attribution lines of a commit message.
+
+    Lines that start with '#' are comments that git removes from the message.
+    """
+    text = "\n".join(line for line in message.splitlines() if not line.startswith("#"))
+    return [match.group(0).strip() for match in _FORBIDDEN.finditer(text)]
+
+
+def main(argv: List[str]) -> int:
+    """Check the commit message file given by git; return the exit code."""
+    if len(argv) < 2:
+        print("commit-msg: usage: commit-msg <message file>", file=sys.stderr)
+        return 2
+    message = Path(argv[1]).read_text(encoding="utf-8", errors="replace")
+    lines = forbidden_lines(message)
+    for line in lines:
+        print(f"commit-msg: not allowed in this project: {line}", file=sys.stderr)
+    if lines:
+        print("commit-msg: remove the line and commit again (see AGENTS.md)", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

@@ -1,0 +1,28 @@
+{
+  // Glob patterns for files to lint
+  "globs": [
+    "docs/**/*.md",
+    "*.md"
+  ],
+  // Glob patterns for files to ignore
+  "ignores": [
+    "docs/adr/**",
+    "docs/issues/[0-9]*.md",
+    "docs/issues/done/**",
+    "docs/testing/**",
+    "docs/private/**",
+    "docs/notes/**",
+    "CLAUDE.md",
+    "CLAUDE.local.md",
+    "GEMINI.md",
+    "NOTES.md",
+    "TODO.md",
+    ".claude/**",
+    ".translated/**",
+    ".venv/**",
+    "node_modules/**",
+    "dist/**",
+    "**/target/**",
+    "**/node_modules/**"
+  ]
+}

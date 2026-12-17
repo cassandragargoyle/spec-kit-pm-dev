@@ -1,0 +1,10 @@
+# Line endings that do not depend on core.autocrlf of the developer
+
+# Windows command scripts need CRLF line endings
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Shell scripts, git hooks and Makefiles need LF line endings (also in a Windows checkout)
+*.sh text eol=lf
+scripts/git-hooks/* text eol=lf
+Makefile text eol=lf

@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0",
+  "bootstrap": {
+    "generator": "bootstrap-scripts",
+    "generatorVersion": "0.1.0",
+    "generatorCommit": "509b94daa50f9013027108c39eab0f8068b36473",
+    "generatorDirty": false,
+    "createdAt": "2026-12-17T17:07:33Z",
+    "lastSyncedAt": "2026-12-17T17:07:33Z"
+  },
+  "project": {
+    "name": "spec-kit-pm-dev",
+    "product": "root"
+  },
+  "layers": [
+    {
+      "id": "base",
+      "version": "0.1.0",
+      "commit": "509b94daa50f9013027108c39eab0f8068b36473"
+    }
+  ],
+  "renderContext": {
+    "PROJECT_NAME": "spec-kit-pm-dev",
+    "PROJECT_NAME_LOWER": "spec-kit-pm-dev",
+    "PROJECT_NAME_UPPER": "SPEC-KIT-PM-DEV",
+    "GITEA_URL": "git@gitea:CassandraGargoyle/spec-kit-pm-dev",
+    "GITHUB_URL": "https://github.com/CassandraGargoyle/spec-kit-pm-dev",
+    "ORGANIZATION": "organization",
+    "ORGANIZATION_LOWER": "organization",
+    "CREATION_DATE": "2026-12-17",
+    "YEAR": "2026",
+    "ISSUE_TRACKING": "github",
+    "ISSUE_DIR": "docs/issues",
+    "ISSUE_DONE_DIR": "docs/issues/done",
+    "GITHUB_REPO": "CassandraGargoyle/spec-kit-pm-dev",
+    "BINARY_NAME": "spec-kit-pm-dev",
+    "PACKAGE_NAME": "spec_kit_pm_dev",
+    "REPOSITORY_INFO": "- **Repository**: <https://github.com/CassandraGargoyle/spec-kit-pm-dev> (GitHub — single source of truth for code and issues)",
+    "ISSUE_LIST": "[existing issues](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues)",
+    "ORIGIN_INFO": "Remote `origin`: `https://github.com/CassandraGargoyle/spec-kit-pm-dev.git`",
+    "CLONE_URL": "https://github.com/CassandraGargoyle/spec-kit-pm-dev.git",
+    "LICENSE_KEY": "mit",
+    "LICENSE_INFO": "MIT (CassandraGargoyle Community Project) - see LICENSE",
+    "GOVERNANCE_CONTRIBUTORS": "Anyone can contribute via pull requests.",
+    "LICENSE_CONTRIBUTION": "By contributing to spec-kit-pm-dev you agree that your contributions will be licensed under the [MIT License](LICENSE)",
+    "LICENSE_README": "MIT (CassandraGargoyle Community Project) - see [LICENSE](LICENSE)."
+  },
+  "hashAlgo": "sha256",
+  "normalization": {
+    "eol": "lf",
+    "trimTrailingWhitespace": false
+  },
+  "managedFiles": [
+    {
+      "path": ".claude/roles/architect.md",
+      "template": ".claude/roles/architect.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:bfd9c06ff6a25d5039598dea8e1bf0534f5af3f43c956d973ae9debed33ed77a"
+    },
+    {
+      "path": ".claude/roles/decision-maker.md",
+      "template": ".claude/roles/decision-maker.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:f51431b14eccff82d1d20a8936d563c9c208168ca8aacb38d22e8ef277e6986b"
+    },
+    {
+      "path": ".claude/roles/developer.md",
+      "template": ".claude/roles/developer.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:a98dc3f53ea508a7046f7d86a308687010265a2a581a323f16864777a26ae4ae"
+    },
+    {
+      "path": ".claude/roles/product_owner.md",
+      "template": ".claude/roles/product_owner.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:eee958751c499390e51a9a33ec0cb4ea5ae458fa2c9c2265cb7b1459c8201689"
+    },
+    {
+      "path": ".claude/roles/techlead.md",
+      "template": ".claude/roles/techlead.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:d12a56f694c9f6dcc719fdeb83f7c6093ecd6f0c23b357a9136319e6b0cdf832"
+    },
+    {
+      "path": ".claude/roles/tester-linux.md",
+      "template": ".claude/roles/tester-linux.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:94299ed9d4d96f19fcc55ed4af201f61f26cb0581ff3c71ec9152e1080eb832e"
+    },
+    {
+      "path": ".claude/roles/tester-windows.md",
+      "template": ".claude/roles/tester-windows.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:9184dedc8a535cc3b0f76c2f33c0bb6ee62457c135c29da5c345d0c85d3f88ad"
+    },
+    {
+      "path": ".claude/roles/tester.md",
+      "template": ".claude/roles/tester.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:447901683a0547cbc0ad6a1d8f6815bea9121f1be139f4c91092926c597d573b"
+    },
+    {
+      "path": ".claude/roles/user.md",
+      "template": ".claude/roles/user.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:f6e04022f433c2a8e8ca61b87fcaad3ae2ad2135ea93bd3646cb05fafb41d0b8"
+    },
+    {
+      "path": ".claude/commands/role.md",
+      "template": ".claude/commands/role.md",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:cfbf256d1301f823e6160c8bd708b7dae3bfaeb99860aa9626a307ea6ad02eae"
+    },
+    {
+      "path": "scripts/setup-venv.sh",
+      "template": "scripts/setup-venv.sh",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:61355e17b7cab417c6f3ae9929fe32113db162c2f9c0e8abf2b068a6e08d392e"
+    },
+    {
+      "path": "scripts/setup-env.py",
+      "template": "templates/scripts/setup-env-TEMPLATE.py",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:69399f191d6f5a0e2c064f7d6aedfcbb87c28d1c2d89c00b31a8450cb0e258fd"
+    },
+    {
+      "path": "scripts/git-hooks/commit-msg",
+      "template": "templates/scripts/git-hooks/commit-msg",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:22489c86f052fbf076234e9da41f98de0ec7148c1f12477aa0edec62814c0830"
+    },
+    {
+      "path": "Makefile",
+      "template": "templates/MAKEFILE-TEMPLATE",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:c2b00d9c1733fd55a03d7cf8257e07bb7c95f6b14c629927de0ee25318ba09cd"
+    },
+    {
+      "path": "docs/contributing/GITHUB-WORKFLOW.md",
+      "template": "templates/docs/contributing/GITHUB-WORKFLOW-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:f4792c018517dd9d40bc03691e9868d757b0657ab4fffe4f15712bbff0e565c6"
+    },
+    {
+      "path": "docs/contributing/CODE-STYLE-CPP.md",
+      "template": "templates/docs/contributing/CODE-STYLE-CPP-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:3f6aae0f65090159d93b4e9b247f6b1c955b446db777df64b74d14677b528365"
+    },
+    {
+      "path": "docs/contributing/CODE-STYLE-GO.md",
+      "template": "templates/docs/contributing/CODE-STYLE-GO-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:ff804040fa2e59dc08dc8190d43384e890bbbcacaa69d3b6f9af3402004323cf"
+    },
+    {
+      "path": "docs/contributing/CODE-STYLE-JAVA.md",
+      "template": "templates/docs/contributing/CODE-STYLE-JAVA-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:8124d0ef45102a0d9097088216848a8bb339197a12f963703dd9e308bcc67b2a"
+    },
+    {
+      "path": "docs/contributing/CODE-STYLE-PYTHON.md",
+      "template": "templates/docs/contributing/CODE-STYLE-PYTHON-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:25df9dce721826a347b9f45410348d291788d24d9de24f1c9f548e6f5d17788a"
+    },
+    {
+      "path": "docs/contributing/TESTING-CPP.md",
+      "template": "templates/docs/contributing/TESTING-CPP-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:eeb84f0fcfffae5e6bc34b6d23ff4e9bfb442004539513a8e90b8bd4f73d68a6",
+      "context": {
+        "EXTENSION": "cpp"
+      }
+    },
+    {
+      "path": "docs/contributing/TESTING-GO.md",
+      "template": "templates/docs/contributing/TESTING-GO-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:73a2e4f3183425d6324969244dbc70e17c9adcfc6ded9fa6a330ade1e81d7024",
+      "context": {
+        "EXTENSION": "go"
+      }
+    },
+    {
+      "path": "docs/contributing/TESTING-JAVA.md",
+      "template": "templates/docs/contributing/TESTING-JAVA-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:834e6b76e5c741ae5f122c2c6a4be7d58421115f7071794484141bab2a591293",
+      "context": {
+        "EXTENSION": "java"
+      }
+    },
+    {
+      "path": "docs/contributing/TESTING-PYTHON.md",
+      "template": "templates/docs/contributing/TESTING-PYTHON-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:1a4a6bac17b5fa0364459ffc53d7f263d14312e59056748e876a70402bb5b1d4",
+      "context": {
+        "EXTENSION": "py"
+      }
+    },
+    {
+      "path": "docs/contributing/README.md",
+      "template": "templates/docs/contributing/README-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:3afddda4c15dcce714d8fd7fa0f799f946be651a5fb4e71465b158eec47b2591"
+    },
+    {
+      "path": "docs/contributing/AI-ASSISTANTS.md",
+      "template": "templates/docs/contributing/AI-ASSISTANTS-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:16c08a3f3333c211f88b7a849f6f28c1f62dd396758e23277ff77f57431c4287"
+    },
+    {
+      "path": "docs/contributing/BUG-REPORTING.md",
+      "template": "templates/docs/contributing/BUG-REPORTING-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:64f5f75743836fd9852773d9e01fd171a2f78a0f52b2f7cfd38592a56a41cf6e"
+    },
+    {
+      "path": "docs/contributing/GIT-WORKFLOW.md",
+      "template": "templates/docs/contributing/GIT-WORKFLOW-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:4fa860bd39fd23dfe66b36f44092a896220fb27128b1eb936c09c4cc2208384c"
+    },
+    {
+      "path": "docs/contributing/ISSUE-DEVELOPMENT-METHODOLOGY.md",
+      "template": "templates/docs/contributing/ISSUE-DEVELOPMENT-METHODOLOGY-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:e4f4b59971f433837f4c2058f968ae4878b9637825d85e4867e8bcfc56efe17f"
+    },
+    {
+      "path": "docs/contributing/MARKDOWN-STYLE.md",
+      "template": "templates/docs/contributing/MARKDOWN-STYLE-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:5449d82f19c1b4a2db731cee2d1f5ad08eeede50a88da2d1c3d02fb703e69494"
+    },
+    {
+      "path": "docs/contributing/NAMING-CONVENTIONS.md",
+      "template": "templates/docs/contributing/NAMING-CONVENTIONS-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:ee33fe35fe5c226409c8594843e4e8a52b611d1b8302f5c8a94b3adf2266ec64"
+    },
+    {
+      "path": "docs/contributing/PDF-GENERATION-WORKFLOW.md",
+      "template": "templates/docs/contributing/PDF-GENERATION-WORKFLOW-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:38a08c16d66803ae13c246e53929e6229bec84ca4ceb31a7b27c60e8e4468633"
+    },
+    {
+      "path": "docs/contributing/TERMINOLOGY.md",
+      "template": "templates/docs/contributing/TERMINOLOGY-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:164ec7c16248502eafb782fb28de452fcf57283088211857f5c0c12051bd1074"
+    },
+    {
+      "path": "docs/contributing/TESTING_METHODOLOGY.md",
+      "template": "templates/docs/contributing/TESTING_METHODOLOGY-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:1c359ebc354937f6726d63c28031503824cc80e27a53b13fa7a951e5c0390b1e"
+    },
+    {
+      "path": "docs/contributing/TODO-GUIDELINES.md",
+      "template": "templates/docs/contributing/TODO-GUIDELINES-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:949c0acfeb2e430ec5d740ddbcf28672f9b7267df96c18bfa9f75133bcb1dae9"
+    },
+    {
+      "path": "docs/contributing/TOOLS-RECOMMENDATIONS.md",
+      "template": "templates/docs/contributing/TOOLS-RECOMMENDATIONS-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:dc3704784e6de57657f0985367513526b6acf3d995345cf8610d754f8085ba93"
+    },
+    {
+      "path": "docs/contributing/TRANSLATION-WORKFLOW.md",
+      "template": "templates/docs/contributing/TRANSLATION-WORKFLOW-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:9bf09efd9e015272db3d64d87484a1090b80d56177ca6bd3132a1e1aa376c5b5"
+    },
+    {
+      "path": "docs/contributing/ISSUE-MANAGEMENT.md",
+      "template": "templates/docs/contributing/ISSUE-MANAGEMENT-GITHUB-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:55098034c42dfdd2743dbe23993dbebb12ec0e7a729e0636d7db9d3ec57e91aa"
+    },
+    {
+      "path": "docs/issues/README.md",
+      "template": "templates/issue-tracking/github/ISSUES-README-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:6d8f90604ac2cdc7cee662c224b494a3abedfddc4530911c40ddb14b9dbb15f2"
+    },
+    {
+      "path": ".claude/skills/commit/SKILL.md",
+      "template": "templates/claude/skills/commit/SKILL.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:790ff1aa5c8ceb38fafac7b0130ff72d85a0b3036f4642a7695fc11ca409f512"
+    },
+    {
+      "path": ".claude/skills/setup-env/SKILL.md",
+      "template": "templates/claude/skills/setup-env/SKILL.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:8d6254470e92d1eb9060926975a4c8d72003617521cbd981b4d5d3e5dc9fe706"
+    },
+    {
+      "path": ".claude/skills/create-issue/SKILL.md",
+      "template": "templates/issue-tracking/github/skills/create-issue/SKILL.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:9c866e35ddb624659c8dd94e17b4c994a47b3669b84e1fd8148a9bee0e6bff71"
+    },
+    {
+      "path": ".claude/skills/finish-branch/SKILL.md",
+      "template": "templates/issue-tracking/github/skills/finish-branch/SKILL.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:8edbc309da954456c37188c18539308b733e7802f09eb6c6a4355b26f2eeeaa7"
+    },
+    {
+      "path": ".claude/skills/implement-issue/SKILL.md",
+      "template": "templates/issue-tracking/github/skills/implement-issue/SKILL.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:a1552ad54d44b8a7dab96d9e2dd4a304512e8f637ae52ca6a6278f5a65b43f60"
+    },
+    {
+      "path": "docs/contributing/GITIGNORE.md",
+      "template": "templates/docs/contributing/GITIGNORE-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:c654b9463fa641af457ce8c8f74800276ae4e9a9fa38ee10a2dc3f5e1226e1ca"
+    },
+    {
+      "path": ".gitignore",
+      "template": "templates/GITIGNORE-TEMPLATE",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:9f45bc58fe822188a0e2a6493292bd6bcbde9c4918031b0331f7800197091898",
+      "context": {
+        "PROJECT_SPECIFIC_IGNORES": "# Add your project-specific ignores here"
+      }
+    },
+    {
+      "path": ".markdownlint.jsonc",
+      "template": "templates/.markdownlint.jsonc",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:85816911b5f2de7824d47ab146d39126099f436fc853780fb6bca3b9f7ec7b62"
+    },
+    {
+      "path": ".markdownlint-cli2.jsonc",
+      "template": "templates/.markdownlint-cli2.jsonc",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:119c0bc8523466e30fd52ee3d204de10484d58262a5fb7603c57de6dfc07f175"
+    },
+    {
+      "path": "LICENSE",
+      "template": "templates/LICENSE-MIT-TEMPLATE",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:71cf319527ee7c632fa89bb779200c23d582504cc100b6904b7d12d425465810"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "template": "templates/GOVERNANCE-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:39487b8ecbcf7896f2f1c02d8c1b3117a093ba3fa1c29ec4dfb0076a4a34caea"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "template": "templates/CONTRIBUTING-TEMPLATE.md",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:5e6dd43185b99b38c60635661d5eaadda9808cf81a5f52ab677f23c8c122b2d8"
+    },
+    {
+      "path": ".gitattributes",
+      "template": "templates/GITATTRIBUTES-TEMPLATE",
+      "layer": "base",
+      "kind": "verbatim",
+      "generatedHash": "sha256:4c72afb99a13418b84638a70234db26e55b87f169fa2e1a21d10bbb5122afd16"
+    },
+    {
+      "path": "AGENTS.md",
+      "template": "templates/AGENTS-MD-TEMPLATE",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:4c856496e8844287767a9495b30732faf7b57cc1e88054f49fdab28d218eb823",
+      "includes": {
+        "ISSUE_TRACKING_SECTION": "templates/issue-tracking/github/AGENTS-MD-SECTION-TEMPLATE"
+      }
+    },
+    {
+      "path": "CLAUDE.md",
+      "template": "templates/CLAUDE-MD-TEMPLATE",
+      "layer": "base",
+      "kind": "rendered",
+      "generatedHash": "sha256:783bcab0c8138aa52a3d8589072f33dbea7e4851cd1cc8d3a5642b6e8e2f30c2"
+    }
+  ],
+  "overrides": [],
+  "signals": []
+}
