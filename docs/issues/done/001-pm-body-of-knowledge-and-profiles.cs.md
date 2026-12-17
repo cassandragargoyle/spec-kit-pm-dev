@@ -1,9 +1,10 @@
 # Issue #1: Znalostní báze projektového řízení a skládané profily v spec-kit-pm
 
-**Status**: Open
+**Status**: Implemented
 **Type**: Enhancement
 **Priority**: high
 **Created**: 2026-12-17
+**Closed**: 2026-12-17
 **GitHub**: #1
 **Language**: český překlad; originálem je [001-pm-body-of-knowledge-and-profiles.md](001-pm-body-of-knowledge-and-profiles.md), který má přednost
 
@@ -160,6 +161,17 @@ Autor nechal otevřené otázky na implementaci (2026-12-17). Rozhodnuto takto:
      Crystal -> methodology. PMBOK Guide, zmíněný v poznámce ke standardům, je modul typu standard.
    - Charter jmenuje profil ve volitelném poli front matter `project_profile`.
 
+## Závěrečná poznámka
+
+- Implementováno v `main` spec-kit-pm 7f49950 (commity c473fa6 a 7f49950 nad podklady b1e885e);
+  spec-kit-pm-dev na něj ukazuje submodulem.
+- Převzetí: [acceptance-001.md](../../testing/acceptance-001.md), kolo 1 CONDITIONAL, kolo 2 PASS.
+- Odchylka od [Postupu](#postup): podle rozhodnutí autora byla větev do `main` spec-kit-pm
+  zmergována přímo, ne přes pull request.
+- Mezery nalezené mimo toto issue: #2, #3, #4, #5, #6.
+- Zbývá: issue pro `portunix specpm` (Mimo rozsah) zatím není založeno; vzdálená větev
+  `feature/001-pm-body-of-knowledge` spec-kit-pm nebyla smazána.
+
 ## Mimo rozsah
 
 - Implementace v `portunix specpm` (Go, repozitář Portunix). Kit je kanonický zdroj; na
@@ -194,7 +206,7 @@ Autor nechal otevřené otázky na implementaci (2026-12-17). Rozhodnuto takto:
 - `markdownlint-cli2` nad změněnými Markdown soubory
 - Ruční zkouška: agent PM v pokusném projektu s profilem `ai-innovation` najde a použije Pre-mortem
 - Akceptační protokol `docs/testing/acceptance-001.md` podle
-  [TESTING_METHODOLOGY.md](../contributing/TESTING_METHODOLOGY.md)
+  [TESTING_METHODOLOGY.md](../../contributing/TESTING_METHODOLOGY.md)
 
 ## Podklady
 

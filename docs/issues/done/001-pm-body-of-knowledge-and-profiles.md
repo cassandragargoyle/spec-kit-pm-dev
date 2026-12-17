@@ -1,9 +1,10 @@
 # Issue #1: Composable PM Body of Knowledge and Project Profiles in spec-kit-pm
 
-**Status**: Open
+**Status**: Implemented
 **Type**: Enhancement
 **Priority**: high
 **Created**: 2026-12-17
+**Closed**: 2026-12-17
 **GitHub**: #1
 **Translation**: Czech version in [001-pm-body-of-knowledge-and-profiles.cs.md](001-pm-body-of-knowledge-and-profiles.cs.md);
 this English file takes precedence
@@ -174,6 +175,18 @@ The author left the open questions to the implementation (2026-12-17). Decided a
      standard module.
    - The Charter names the profile in the optional front-matter field `project_profile`.
 
+## Closing Note
+
+- Implemented in spec-kit-pm `main` 7f49950 (commits c473fa6 and 7f49950 on top of the drafts
+  b1e885e); spec-kit-pm-dev points the submodule to it.
+- Acceptance: [acceptance-001.md](../../testing/acceptance-001.md), round 1 CONDITIONAL, round 2
+  PASS.
+- Deviation from the [Procedure](#procedure): by decision of the author, the branch was merged
+  into `main` of spec-kit-pm directly, not through a pull request.
+- Gaps found outside this issue: #2, #3, #4, #5, #6.
+- Still open: the issue for `portunix specpm` (Out of Scope) is not created yet; the remote
+  branch `feature/001-pm-body-of-knowledge` of spec-kit-pm was not deleted.
+
 ## Out of Scope
 
 - The implementation in `portunix specpm` (Go, Portunix repository). The kit is the canonical
@@ -210,7 +223,7 @@ The author left the open questions to the implementation (2026-12-17). Decided a
 - Manual test: the PM agent in a trial project with the profile `ai-innovation` finds and uses
   Pre-mortem
 - Acceptance protocol `docs/testing/acceptance-001.md` following
-  [TESTING_METHODOLOGY.md](../contributing/TESTING_METHODOLOGY.md)
+  [TESTING_METHODOLOGY.md](../../contributing/TESTING_METHODOLOGY.md)
 
 ## Source Material
 
