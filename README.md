@@ -8,7 +8,14 @@
 
 ## Getting Started
 
-TODO: Add project description
+Development project for [spec-kit-pm](https://github.com/CassandraGargoyle/spec-kit-pm).
+The developed project is the git submodule `submodule/spec-kit-pm`:
+
+```bash
+git clone --recurse-submodules https://github.com/CassandraGargoyle/spec-kit-pm-dev.git
+# In an existing clone:
+git submodule update --init
+```
 
 Prepare the development environment (prerequisites, Portunix, uv, git hooks):
 

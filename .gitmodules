@@ -1,0 +1,3 @@
+[submodule "submodule/spec-kit-pm"]
+	path = submodule/spec-kit-pm
+	url = https://github.com/CassandraGargoyle/spec-kit-pm.git

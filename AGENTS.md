@@ -10,7 +10,9 @@
 
 - **Repository**: <https://github.com/CassandraGargoyle/spec-kit-pm-dev> (GitHub — single source of truth for code and issues)
 - **Project Name**: spec-kit-pm-dev
-- **Primary Purpose**: To be defined
+- **Primary Purpose**: Development project for
+  [spec-kit-pm](https://github.com/CassandraGargoyle/spec-kit-pm), included as the git submodule
+  `submodule/spec-kit-pm`
 - **Primary Language**: To be defined
 - **Platforms**: Linux, Windows (macOS development status to be defined)
 
@@ -26,6 +28,7 @@
 
 ## Project Structure
 
+- `/submodule/spec-kit-pm/` - The developed project spec-kit-pm (git submodule)
 - `/docs/` - Documentation including contributing guidelines
 - `/scripts/` - Installation and setup scripts, git hooks in `scripts/git-hooks/`
 - `/templates/` - Project templates
@@ -143,8 +146,10 @@ See [docs/contributing/ISSUE-MANAGEMENT.md](docs/contributing/ISSUE-MANAGEMENT.m
 
 ```bash
 # Clone the repository
-git clone https://github.com/CassandraGargoyle/spec-kit-pm-dev.git
+git clone --recurse-submodules https://github.com/CassandraGargoyle/spec-kit-pm-dev.git
 cd spec-kit-pm-dev
+# In an existing clone without the submodule:
+git submodule update --init
 
 # Setup wizard: prerequisites, Portunix (optional, recommended), uv sync and the git
 # hooks of scripts/git-hooks/ (asks before every change)
@@ -190,4 +195,10 @@ The `commit-msg` hook rejects a `Co-Authored-By: Claude` line.
 <!-- Add the dependencies, architecture, key components, configuration and deployment
 of the project here, each as its own ### section, as they become known -->
 
-To be documented
+### Submodule spec-kit-pm
+
+- `submodule/spec-kit-pm` is the repository
+  <https://github.com/CassandraGargoyle/spec-kit-pm>; changes of spec-kit-pm are made and
+  committed inside the submodule and pushed to its own repository
+- After a commit in the submodule, commit the new submodule pointer in spec-kit-pm-dev
+- Update the submodule to the latest `main`: `git submodule update --remote submodule/spec-kit-pm`

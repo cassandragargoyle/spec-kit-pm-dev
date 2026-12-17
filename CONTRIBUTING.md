@@ -15,7 +15,7 @@ point; the workflow and language-specific guidelines live in
 2. **Clone**
 
    ```bash
-   git clone https://github.com/CassandraGargoyle/spec-kit-pm-dev.git
+   git clone --recurse-submodules https://github.com/CassandraGargoyle/spec-kit-pm-dev.git
    cd spec-kit-pm-dev
    ```
 
