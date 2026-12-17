@@ -145,6 +145,35 @@ framework, approach, technique, tool. The value `type` in the manifest is one of
    `techniques/pre-mortem`).
 3. Which profile files (`lifecycle`, `gates`, `governance`, `roles`) belong to the first version.
 
+## Decisions
+
+The author left the open questions to the implementation (2026-12-17). Decided as follows:
+
+1. **Composed profiles go to a new top-level directory `project-profiles/<id>/`.** `profiles/`
+   came with the initial scaffold of the kit (spec 003) as the profile of an **organisation** that
+   forks the kit: `profiles/<org>/identity.yml`, organisation principles in
+   `profiles/<org>/principles/`, extra initiation questions. `agents/pm.md` selects at most one
+   profile from `profiles/` by the organisation and never merges profiles. A composed project
+   profile is a different thing (it is chosen per project and composes modules), so sharing the
+   directory would break this rule. `profiles/` stays for organisations and is described as
+   "organisation profile"; the new term is "project profile".
+2. **Flat module path `body-of-knowledge/<type>/<id>/`** (for example `techniques/pre-mortem/`),
+   where `<type>` is the plural of the manifest `type`. The group of the draft (`risk-management`)
+   is the manifest field `category`, so a module is found by one rule and a test checks that the
+   path matches `type` and `id`. Every `id` is unique across the whole catalogue.
+3. **First version of a project profile: `manifest.json`, `README.md` and `lifecycle.json`.**
+   `lifecycle.json` holds the phases of the profile and the decision gates between them (one
+   contract, because a gate exists only between two phases). `governance.json` and `roles.json`
+   are left out: the roles of a project are named in the Charter, and their assignment is the
+   output of the technique RACI. They can be added later with their own contract.
+4. **Additional decisions of the implementation:**
+   - The manifest field `status` is `catalogued` (manifest only) or `documented` (with
+     `instructions.md`); `instructions.md` is required only for `documented` modules.
+   - Items named only in the overview by management approach get a category: Scrumban ->
+     approach, Crystal -> methodology. The PMBOK Guide, named in the note to the standards, is a
+     standard module.
+   - The Charter names the profile in the optional front-matter field `project_profile`.
+
 ## Out of Scope
 
 - The implementation in `portunix specpm` (Go, Portunix repository). The kit is the canonical
