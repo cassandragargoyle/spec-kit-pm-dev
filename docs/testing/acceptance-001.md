@@ -109,16 +109,16 @@ nothing in the kit.
 ### Real Gaps Outside This Branch — Proposed New Issues
 
 The same gaps exist on `main`; the agent met them on a real use case. They do not block the
-merge. New issues are proposed (not yet created; the user decides):
+merge. Each one is a new issue:
 
-- **N1** No risk register template: `templates/risks/` holds only `.gitkeep`, while Pre-mortem
+- **N1** [#2](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues/2): No risk register template: `templates/risks/` holds only `.gitkeep`, while Pre-mortem
   and the PM agent refer to "the scale of the project's risk register".
-- **N2** `agents/risk-analyst.md` is still `planned`: classification and tracking of risks are TBD.
-- **N3** `README.md` and `commands/README.md` mention `/specpm.risks`, but only
+- **N2** [#3](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues/3): `agents/risk-analyst.md` is still `planned`: classification and tracking of risks are TBD.
+- **N3** [#4](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues/4): `README.md` and `commands/README.md` mention `/specpm.risks`, but only
   `commands/init.md` exists.
-- **N4** The PM agent preflight does not check the Charter sections required by its fields
+- **N4** [#5](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues/5): The PM agent preflight does not check the Charter sections required by its fields
   (*Principles*) nor the checks the principle `ai-dominant` requires before the Charter is active.
-- **N5** The decision log has no way to record a past decision whose details are not known
+- **N5** [#6](https://github.com/CassandraGargoyle/spec-kit-pm-dev/issues/6): The decision log has no way to record a past decision whose details are not known
   (rule 3 against rule 7 of the decision log template).
 
 ### Observations
