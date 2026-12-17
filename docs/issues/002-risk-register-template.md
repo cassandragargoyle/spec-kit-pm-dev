@@ -37,3 +37,11 @@ scale of likelihood and impact, the columns of a risk, and a format of the risk 
 - `uv run pytest` in `submodule/spec-kit-pm`
 - `markdownlint-cli2` on the changed files
 - Manual test: a PM agent fills `risks.md` from the template after a pre-mortem
+
+## Note: Fields Used by Portunix
+
+Found on 2026-12-18 during the analysis for cassandragargoyle/portunix#272.
+
+The embedded Portunix command `/specpm.risks` already writes `risks.md` with the fields id,
+title, owner, likelihood, impact, mitigation and residual (see #4). The template should cover
+these fields, or #4 must change the Portunix command to the columns of the template.
